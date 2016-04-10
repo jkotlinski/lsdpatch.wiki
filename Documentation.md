@@ -22,21 +22,21 @@ Double click the .jar file. If this doesn't work, try "java -jar LSDPatcher" on 
 
 ###Version upgrade (Move kits from old ROM)
 
-    1  Open new version ROM
-    1  Select "Import kits from ROM" in menu
-    1  Select old version ROM (with your custom kits)
-    1  Save ROM & use it 
+1. Open new version ROM
+1. Select "Import kits from ROM" in menu
+1. Select old version ROM (with your custom kits)
+1. Save ROM & use it 
 
 ###Patching in your own samples
 
-  1  Load the original Little Sound Dj ROM image.
-  1  Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
-  1  To get rid of any old samples, select them and click "drop sample."
-  1  Press "add sample" to add a sample. (The program looks for 16-bit .wav files.)
-  1  Repeat previous step until you added all samples needed. If you run out of space, text will turn red and you have to drop samples.
-  1  Type the name of your new kit into the white textfield left to the "rename kit" button. Then, commit the change by clicking the "rename kit" button.
-  1  Press "save rom..." to save the new Little Sound Dj ROM image.
-  1  Use your new kit with pleasure. 
+1. Load the original Little Sound Dj ROM image.
+1. Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
+1. To get rid of any old samples, select them and click "drop sample."
+1. Press "add sample" to add a sample. (The program looks for 16-bit .wav files.)
+1. Repeat previous step until you added all samples needed. If you run out of space, text will turn red and you have to drop samples.
+1. Type the name of your new kit into the white textfield left to the "rename kit" button. Then, commit the change by clicking the "rename kit" button.
+1. Press "save rom..." to save the new Little Sound Dj ROM image.
+1. Use your new kit with pleasure. 
 
 The total sample time for one kit is limited to about 2.8 seconds. When the text in the lower left turns red, the kit is full and you must either drop some sample or cut down the length of the samples you already use.
 
