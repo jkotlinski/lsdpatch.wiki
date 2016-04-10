@@ -14,11 +14,11 @@ Double click the .jar file. If this doesn't work, try "java -jar LSDPatcher" on 
 
 ###Patching in ready-made sample kits
 
-    1  Load the original Little Sound Dj ROM image.
-    1  Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
-    1  Click "load kit" and select the kit to patch in.
-    1  Press "save rom..." to save the new Little Sound Dj ROM image.
-    1  Use your new ROM image with pleasure. 
+1 Load the original Little Sound Dj ROM image.
+1 Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
+1 Click "load kit" and select the kit to patch in.
+1 Press "save rom..." to save the new Little Sound Dj ROM image.
+1 Use your new ROM image with pleasure. 
 
 ###Version upgrade (Move kits from old ROM)
 
