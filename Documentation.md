@@ -1,4 +1,4 @@
-This tool can be used to compile and patch your own sample kits into Little Sound Dj.
+This tool can be used to compile and patch your own sample kits into Little Sound Dj. It also allows modifying palettes.
 
 ###Requirements
 
@@ -46,3 +46,7 @@ The dithering slider may improve the perceived bit depth when going from 8/16-bi
 
   *  The sound amplitudes should be pushed up as much as possible. Normalize and then maybe add +3db gain.
   *  LSDPatcher has really crappy resampling routines, no antialiasing or interpolation. It may be a good idea to do the conversion from 44100 to 11468 Hz in your normal wave editor. 
+
+###Modifying Palettes
+
+To enter the Palette Editor, select Palette->Edit Palette in the menu.
