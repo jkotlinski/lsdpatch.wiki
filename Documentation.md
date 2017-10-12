@@ -1,6 +1,6 @@
 This tool can be used to compile and patch your own sample kits into Little Sound Dj. It also allows modifying palettes.
 
-###Requirements
+### Requirements
 
   * A reasonably new version of Java. http://www.java.com
   * The original Little Sound Dj ROM image.
@@ -8,11 +8,11 @@ This tool can be used to compile and patch your own sample kits into Little Soun
 
 If you want to transfer the ROM images to cartridge, you will also need a backup system, like the GB Xchanger or GB Transferer.
 
-###Startup
+### Startup
 
 Double click the .jar file. If this doesn't work, try "java -jar LSDPatcher" on the command line.
 
-###Patching in ready-made sample kits
+### Patching in ready-made sample kits
 
 1. Load the original Little Sound Dj ROM image.
 1. Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
@@ -20,14 +20,14 @@ Double click the .jar file. If this doesn't work, try "java -jar LSDPatcher" on 
 1. Press "save rom..." to save the new Little Sound Dj ROM image.
 1. Use your new ROM image with pleasure. 
 
-###Version upgrade (Move kits from old ROM)
+### Version upgrade (Move kits from old ROM)
 
 1. Open new version ROM
 1. Select "Import kits from ROM" in menu
 1. Select old version ROM (with your custom kits)
 1. Save ROM & use it 
 
-###Patching in your own samples
+### Patching in your own samples
 
 1. Load the original Little Sound Dj ROM image.
 1. Select the sample bank you wish to overwrite. This is done by using the combo box in the top left.
@@ -42,11 +42,11 @@ The total sample time for one kit is limited to about 2.8 seconds. When the text
 
 The dithering slider may improve the perceived bit depth when going from 8/16-bit to 4-bit by adding some random noise.
 
-###On Preparing Samples
+### On Preparing Samples
 
   *  The sound amplitudes should be pushed up as much as possible. Normalize and then maybe add +3db gain.
   *  LSDPatcher has really crappy resampling routines, no antialiasing or interpolation. It may be a good idea to do the conversion from 44100 to 11468 Hz in your normal wave editor. 
 
-###Modifying Palettes
+### Modifying Palettes
 
 To enter the Palette Editor, select Palette->Edit Palette in the menu.
