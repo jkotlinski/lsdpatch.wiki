@@ -23,7 +23,7 @@ Double click the .jar file. If this doesn't work, try "java -jar LSDPatcher" on 
 ### Version upgrade (Move kits from old ROM)
 
 1. Open new version ROM
-1. Select "Import kits from ROM" in menu
+1. Click "import kits from rom" button
 1. Select old version ROM (with your custom kits)
 1. Save ROM & use it 
 
